@@ -1,4 +1,4 @@
-# Gender Recognition System using CNN
+# Eye-Based Gender Classification using CNN
 
 A deep learning model that classifies gender from eye images using a Convolutional Neural Network (CNN) built with TensorFlow/Keras.
 
