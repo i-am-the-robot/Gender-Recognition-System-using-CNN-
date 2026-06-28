@@ -85,7 +85,7 @@ pip install tensorflow opencv-python numpy pandas scikit-learn
 
 3. **Run the script**
    ```bash
-   python RDA212_Practical.py
+   python Eye-Based Gender Classification using CNN.py
    ```
 
 4. **Predict on a new image** — Update the image path near the bottom of the script:
@@ -109,7 +109,7 @@ Predicted gender: male
 ## Project Structure
 
 ```
-├── RDA212_Practical.py      # Main script
+├── Eye-Based Gender Classification using CNN.py      # Main script
 ├── README.md                # Project documentation
 └── eye_gender_data/
     ├── Training_set.csv
